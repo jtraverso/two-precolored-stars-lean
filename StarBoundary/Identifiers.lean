@@ -40,8 +40,7 @@ theorem recover_ordinary (g : s.G) (e : E) (eq : s.code g = .inl e) :
   · obtain ⟨l,r⟩ := s.right_spec i
     simp [locate,l,r,newR]
   · obtain ⟨l,r⟩ := s.pair_spec i
-    simp [locate,l,r]
-    exact s.pairIndex.symm_apply_apply i
+    simp [locate,l,r] <;> exact s.pairIndex.symm_apply_apply i
 
 theorem code_left (i : I) : ∃! g : s.G, s.code g = lStar (some i) := by
   obtain ⟨j,rfl⟩ := s.σ.surjective i

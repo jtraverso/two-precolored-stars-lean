@@ -101,7 +101,10 @@ def omitting (z : I × I) : Finset Order := univ.filter fun p => act p z.1 ≠ z
 def catalog : Finset (Finset Order) :=
   insert univ ((univ.image omitting) ∪ (univ.image fun p : Order => univ.erase p))
 
-variable {X Y D : Type*} (J : Pole X Y D)
+end Pole
+
+namespace Pole
+variable {X Y D : Type*} (K : Pole A B E) (J : Pole X Y D)
 def Joined (h : Equiv.Perm I) (π f : Order) : Prop :=
   ∃ (c : Edges E → Fin 4) (d : Edges D → Fin 4),
     Proper K.a K.b c ∧ Proper J.a J.b d ∧

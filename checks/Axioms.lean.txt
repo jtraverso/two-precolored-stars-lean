@@ -1,0 +1,9 @@
+import TwoStarsSolution
+#print axioms TwoStars.Paper.theorem_1_1
+#print axioms TwoStars.Paper.lemma_1_2
+#print axioms TwoStars.Paper.lemma_2_1
+#print axioms TwoStars.Paper.lemma_2_2
+#print axioms TwoStars.Paper.corollary_3_1
+#print axioms TwoStars.Paper.corollary_3_2
+#print axioms TwoStars.Paper.lemma_4_1
+#print axioms TwoStars.Paper.theorem_7_1

@@ -1,0 +1,88 @@
+version: v0.4
+project:
+  name: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
+  description: >-
+    Delete the centers of two adjacent stars joined by a single edge in a finite
+    4-regular bipartite multigraph. Keep the three labeled ports on each side.
+    When the interior is connected, at least two permutations of each parity
+    extend, exactly four permutations extend iff a bridge separates the ports
+    into mixed triples, and otherwise at least five extend. Simple examples of
+    arbitrary size attain 4, 5 and 6. We prove avoidance of any specified
+    pairing, the deleted matching and mixed split tests for one correspondence,
+    the catalog of sixteen labeled families, the lower bound on intermediate
+    orders under joining, and the five-against-one crossing lemma.
+    Separately, six degree-two vertices in a finite connected bipartite
+    multigraph with all other degrees four admit six distinct palettes in a
+    proper four-edge coloring iff the order is odd.
+  authors: ["Juan Pablo Traverso Gianini"]
+  responsible_maintainers: ["Juan Pablo Traverso Gianini"]
+  license: Apache-2.0
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C15", "05C70"]
+sources:
+  - title: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
+    type: paper
+    authors: ["Juan Pablo Traverso Gianini"]
+    location: "Preprint 1.0, Sections 1 through 7 (private manuscript at preparation)"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The named statements are listed in source order in the solution."
+related_formalizations:
+  - id: "PALOMAR-2026-10-18-000029 v2 (jtraverso/galvin-dinitz @ 84dcda4c2a760f2b52b7e813affe7e6968f8bfce)"
+    relationship: builds-on
+    note: "The solution imports the registered bipartite coloring library through Lake. The challenge spells out properness on edge identifiers."
+status:
+  scope: "All eight numbered statements. Proof alternatives, search programs and computational statistics are outside the comparison."
+  sorry_count: 8
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: manual
+    - method: agent
+      models: ["ChatGPT/Codex"]
+      tool_setup: "Author-directed mathematical development, Lean proofs, editing and verification."
+  notes: "All eight holes are challenge statements. The solution checks the four CERTO traces in the kernel."
+fidelity:
+  divergences: "Poles retain individual port labels, even at coincident vertices. Orders are encoded by parity and a residue modulo three. The solution uses a local exchange for one cut, direct certificates for all four profiles, and the Hall construction for palettes."
+review:
+  status: agent-reviewed
+  reviewers: ["Codex"]
+  notes: "Statement and definition comparison with pp.all and axiom queries on the eight solutions. No claim of journal peer review."
+alignment:
+  statements:
+    - source: "Theorem 1.1"
+      lean: TwoStars.Paper.theorem_1_1
+      module: TwoStarsSolution
+      status: proved
+    - source: "Lemma 1.2"
+      lean: TwoStars.Paper.lemma_1_2
+      module: TwoStarsSolution
+      status: proved
+    - source: "Lemma 2.1"
+      lean: TwoStars.Paper.lemma_2_1
+      module: TwoStarsSolution
+      status: proved
+    - source: "Lemma 2.2"
+      lean: TwoStars.Paper.lemma_2_2
+      module: TwoStarsSolution
+      status: proved
+    - source: "Corollary 3.1"
+      lean: TwoStars.Paper.corollary_3_1
+      module: TwoStarsSolution
+      status: proved
+    - source: "Corollary 3.2"
+      lean: TwoStars.Paper.corollary_3_2
+      module: TwoStarsSolution
+      status: proved
+    - source: "Lemma 4.1"
+      lean: TwoStars.Paper.lemma_4_1
+      module: TwoStarsSolution
+      status: proved
+    - source: "Theorem 7.1"
+      lean: TwoStars.Paper.theorem_7_1
+      module: TwoStarsSolution
+      status: proved

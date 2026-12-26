@@ -1,0 +1,21 @@
+{
+  "challenge_module": "TwoStarsChallenge",
+  "solution_module": "TwoStarsSolution",
+  "theorem_names": [
+    "TwoStars.Paper.theorem_1_1",
+    "TwoStars.Paper.lemma_1_2",
+    "TwoStars.Paper.lemma_2_1",
+    "TwoStars.Paper.lemma_2_2",
+    "TwoStars.Paper.corollary_3_1",
+    "TwoStars.Paper.corollary_3_2",
+    "TwoStars.Paper.lemma_4_1",
+    "TwoStars.Paper.theorem_7_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

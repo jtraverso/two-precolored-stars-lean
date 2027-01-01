@@ -1,19 +1,59 @@
 version: v0.4
 project:
   name: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
-  description: >-
-    Delete the centers of two adjacent stars joined by a single edge in a finite
-    4-regular bipartite multigraph. Keep the three labeled ports on each side.
-    When the interior is connected, at least two permutations of each parity
-    extend, exactly four permutations extend iff a bridge separates the ports
-    into mixed triples, and otherwise at least five extend. Simple examples of
-    arbitrary size attain 4, 5 and 6. We prove avoidance of any specified
-    pairing, the deleted matching and mixed split tests for one correspondence,
-    the catalog of sixteen labeled families, the lower bound on intermediate
-    orders under joining, and the five-against-one crossing lemma.
-    Separately, six degree-two vertices in a finite connected bipartite
-    multigraph with all other degrees four admit six distinct palettes in a
-    proper four-edge coloring iff the order is odd.
+  description: |-
+    Delete two adjacent vertices joined by a single edge in a finite 4-regular
+    bipartite multigraph. The remaining graph has three labeled ports on each
+    side. An order is a bijection from the left labels to the right labels.
+    It extends if some proper four-edge coloring of the original graph gives
+    equal colors to each paired set of ports. Write O(K) for the extending
+    orders of a pole K. For results (1) through (6) assume the ordinary
+    interior is connected, except in (3). Parallel edges and coincident port
+    endpoints are allowed.
+
+    (1) Theorem 1.1. At least two orders of each parity extend. Exactly four
+    extend if and only if an interior bridge separates the six ports into two
+    triples, each meeting both sides. Otherwise at least five extend. Each
+    of the counts four, five, and six occurs in arbitrarily large simple examples.
+
+    (2) Lemma 1.2. For every prescribed bijection, one proper four-edge
+    coloring gives different colors to the two ports in each of its three
+    pairs simultaneously.
+
+    (3) Lemma 2.1. Even without connectivity, some extending order pairs left
+    label i with right label j if and only if deleting their two endpoints
+    from the ordinary interior leaves a perfect matching on the remaining
+    vertices.
+
+    (4) Lemma 2.2. No extending order pairs i with j if and only if an
+    interior bridge separates the other two left ports and right port j
+    from left port i and the other two right ports.
+
+    (5) Corollary 3.1. The 16 possible labeled families O(K) are the full
+    set of six permutations, the six families that omit one permutation
+    each, and the nine families that exclude both permutations containing
+    a specified left-right pair. Every family occurs in simple examples
+    with arbitrarily many interior vertices on each side.
+
+    (6) Corollary 3.2. For two such connected poles K and J, every bijection
+    gluing the right ports of K to the left ports of J, and every prescribed
+    outer order, at least max(2, |O(K)| + |O(J)| - 6) distinct orders on K
+    admit proper colorings of the two poles that agree on all three joins
+    and realize the outer order. Each order is counted once.
+
+    (7) Lemma 4.1. In a finite connected bipartite piece, five labeled ports
+    on the left complete every left degree to four. On the right, one vertex
+    has ordinary degree three and all others have degree four. Set aside any
+    one label. For every partition of the remaining four labels into two
+    nonempty parts there is a pair across the parts and a proper four-edge
+    coloring in which the color missing at the degree-three vertex occurs
+    on exactly that pair among all five ports. Removing either selected port
+    leaves four distinct port colors.
+
+    (8) Theorem 7.1. In a finite connected bipartite multigraph with six
+    vertices of degree two and all other degrees four, a proper four-edge
+    coloring with six distinct palettes on those vertices exists if and
+    only if the number of vertices is odd.
   authors: ["Juan Pablo Traverso Gianini"]
   responsible_maintainers: ["Juan Pablo Traverso Gianini"]
   license: Apache-2.0
@@ -26,7 +66,7 @@ sources:
   - title: "Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs"
     type: paper
     authors: ["Juan Pablo Traverso Gianini"]
-    location: "Preprint 1.0, Sections 1 through 7 (private manuscript at preparation)"
+    location: "Preprint 1.0, Sections 1–7, https://doi.org/10.5281/zenodo.25645081"
     relationship: formalizes
     author_endorsement: participated
     note: "The named statements are listed in source order in the solution."
